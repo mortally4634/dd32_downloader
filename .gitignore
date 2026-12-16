@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+
+# Built binary (rebuild with `cargo build --release`)
+/dd32_downloader.exe
+
+# Secrets: API keys, user IDs, browser cookies
+/credentials/
+
+# Downloaded media, archive DB and API cache
+/downloads/
+.dd32_archive.sqlite*
+.dd32_cache/
+failed_downloads.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Scratch
+/_test*/
+/_b/
