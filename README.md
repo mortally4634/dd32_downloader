@@ -28,17 +28,3 @@ dd32_downloader --help
 ```
 
 `jobs.txt`: one `URL` or `URL | tags` per line; `#` starts a comment.
-
-## Speed and caching
-
-- `--prefetch N` fetches N result pages at once; `--page-size N` asks for more posts per page.
-  Request starts are still spaced by `--delay`, which adapts upward automatically on HTTP 429.
-- API pages, the Kemono creator index and engine detection are cached in
-  `<output>/.dd32_cache/` (`--cache-ttl`, `--no-cache`, `--clear-cache`). Re-running after a
-  crash replays cached pages without touching the network. `--update` always fetches fresh pages.
-- Downloaded files are tracked in `<output>/.dd32_archive.sqlite`, so repeat runs skip them.
-
-## Secrets
-
-Saved API keys and cookie paths live in `credentials/credentials.json` next to the executable.
-`credentials/`, `downloads/` and build output are git-ignored; never commit them.
