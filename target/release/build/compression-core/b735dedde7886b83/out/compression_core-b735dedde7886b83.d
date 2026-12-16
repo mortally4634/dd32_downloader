@@ -1,0 +1,10 @@
+C:\Users\kara\Documents\.code\dd32_downloader\target\release\build\compression-core/b735dedde7886b83\out\compression_core-b735dedde7886b83.d: C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+C:\Users\kara\Documents\.code\dd32_downloader\target\release\build\compression-core/b735dedde7886b83\out\libcompression_core-b735dedde7886b83.rlib: C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+C:\Users\kara\Documents\.code\dd32_downloader\target\release\build\compression-core/b735dedde7886b83\out\libcompression_core-b735dedde7886b83.rmeta: C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs:
+C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs:
+C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs:
+C:\Users\kara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs:
